@@ -1,39 +1,79 @@
 Hi, I'm Shaik Jakeer 👋
 
-Aspiring Python Developer | Exploring Generative AI
+Aspiring Python Developer | Generative AI Enthusiast
 
-I'm a Computer Science graduate interested in Python development, backend technologies, and Generative AI.
+Computer Science graduate passionate about software development, Python programming, and Generative AI.
 
-Currently, I'm strengthening my programming fundamentals and building practical development skills.
+I'm currently strengthening my programming fundamentals, exploring backend development, and building practical projects to develop real-world technical skills.
 
-🛠️ Technologies I'm Learning
+👨‍💻 About Me
 
-Python
+🎓 B.Tech in Computer Science and Engineering (2024).
 
-MySQL
+🐍 Currently learning and practising Python.
 
-Git & GitHub
+🗄️ Revising SQL and database fundamentals.
+
+🤖 Exploring Generative AI and AI-powered applications.
+
+🚀 Focused on building practical projects and improving problem-solving skills.
+
+🎯 Working towards becoming a Generative AI Application Developer.
+
+🛠️ Technologies & Skills
+
+Programming
+
+Python (Learning and practising)
+
+Database
+
+MySQL (Fundamentals)
+
+Tools
+
+Git
+
+GitHub
+
+Currently Exploring
 
 REST APIs
 
+FastAPI
+
 Generative AI
 
-🎯 Current Goals
+Large Language Models (LLMs)
 
-Strengthen Python programming fundamentals.
+📚 Current Learning Journey
 
-Improve SQL and database skills.
+Python Programming Fundamentals
 
-Build practical Python applications.
+MySQL and Database Management
 
-Learn backend development and API integration.
+Python Application Development
 
-Explore Generative AI application development.
+Backend Development and REST APIs
 
-📚 Learning Philosophy
+Generative AI Application Development
 
-I believe in learning by building, practising consistently, and improving through real-world projects.
+🚀 Projects
+
+My projects and practical implementations will be added here as I progress through my learning journey.
+
+📈 My Development Goals
+
+Write clean and maintainable code.
+
+Improve problem-solving abilities.
+
+Build useful real-world applications.
+
+Develop practical backend and AI development skills.
+
+Contribute to meaningful software projects.
 
 📫 Connect With Me
 
-GitHub: https://github.com/SHAIK-JAKEER
+GitHub: SHAIK-JAKEER
