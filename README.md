@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi, I'm Shaik Jakeer 👋
 
-<!--
-**SHAIK-JAKEER/SHAIK-JAKEER** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Python Developer | Exploring Generative AI
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate interested in Python development, backend technologies, and Generative AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm strengthening my programming fundamentals and building practical development skills.
+
+🛠️ Technologies I'm Learning
+
+Python
+
+MySQL
+
+Git & GitHub
+
+REST APIs
+
+Generative AI
+
+🎯 Current Goals
+
+Strengthen Python programming fundamentals.
+
+Improve SQL and database skills.
+
+Build practical Python applications.
+
+Learn backend development and API integration.
+
+Explore Generative AI application development.
+
+📚 Learning Philosophy
+
+I believe in learning by building, practising consistently, and improving through real-world projects.
+
+📫 Connect With Me
+
+GitHub: https://github.com/SHAIK-JAKEER
